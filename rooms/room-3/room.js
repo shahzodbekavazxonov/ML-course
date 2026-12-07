@@ -1,5 +1,5 @@
 registerRoom({
-  slot: "room-2",
+  slot: "room-3",
   status: "ready",
   title: "The Future Leak",
   topic: "Leakage: a feature that is not known at prediction time",
